@@ -1,0 +1,11 @@
+services:
+  extractor:
+    build: .
+    image: structured-data-extractor:latest
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env            # OPENAI_API_KEY lives here; never baked into the image
+    volumes:
+      - ./dlq:/app/dlq  # dead-letter queue persists on the host for human review
+    restart: unless-stopped

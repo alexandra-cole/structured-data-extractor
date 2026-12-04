@@ -1,0 +1,8 @@
+# Mirrors [project.dependencies] in pyproject.toml, for Streamlit Community Cloud / pip users.
+pydantic>=2.7
+openai>=1.40
+pypdf>=4.0
+beautifulsoup4>=4.12
+python-dotenv>=1.0
+streamlit>=1.40
+json-repair>=0.30

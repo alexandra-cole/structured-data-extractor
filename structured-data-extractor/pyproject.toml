@@ -1,0 +1,26 @@
+[project]
+name = "structured-data-extractor"
+version = "1.0.0"
+description = "Fault-tolerant LLM extraction of messy invoices into strict Pydantic v2 records, with reflection retries and a dead-letter queue."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "openai>=1.40",
+    "pypdf>=4.0",
+    "beautifulsoup4>=4.12",
+    "python-dotenv>=1.0",
+    "streamlit>=1.40",
+    "json-repair>=0.30",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "reportlab>=4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
