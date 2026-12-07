@@ -1,9 +1,0 @@
-.env
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-.streamlit/secrets.toml
-dlq/*.jsonl
-!dlq/.gitkeep
-.DS_Store
