@@ -61,7 +61,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh        # macOS / Linux
 # powershell -c "irm https://astral.sh/uv/install.ps1 | iex"   # Windows
 
 # 2. Get the code and dependencies
-git clone https://github.com/<your-username>/structured-data-extractor.git
+git clone https://github.com/alexandra-cole/structured-data-extractor.git
 cd structured-data-extractor
 uv python pin 3.11
 uv sync                      # creates .venv and installs runtime + dev deps
