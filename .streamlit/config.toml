@@ -6,5 +6,5 @@ maxUploadSize = 20
 gatherUsageStats = false
 
 [theme]
-base = "light"
-primaryColor = "#1d4ed8"
+base = "dark"
+primaryColor = "#60a5fa"
